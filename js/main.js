@@ -247,12 +247,11 @@
 
         $('#veille-method').innerHTML =
             '<div><h3>Mes outils</h3><ul class="method-list">' +
-                v.outils.map(function (o) { return '<li><strong>' + esc(o.nom) + '</strong> — ' + esc(o.texte) + '</li>'; }).join('') +
+                v.outils.map(function (o) { return '<li><strong>' + esc(o.nom) + '</strong><span>' + esc(o.texte) + '</span></li>'; }).join('') +
             '</ul></div>' +
             '<div><h3>Mes sources</h3><ul class="pills">' +
                 v.sources.map(function (s) { return '<li><a href="' + esc(s.lien) + '" target="_blank" rel="noopener noreferrer">' + esc(s.nom) + '</a></li>'; }).join('') +
-            '</ul></div>' +
-            '<div><h3>Ma démarche</h3><p>' + esc(v.demarche) + '</p></div>';
+            '</ul></div>';
 
         $('#veille-grid').innerHTML = v.articles.map(function (a, i) {
             return '<li class="veille-item reveal">' +

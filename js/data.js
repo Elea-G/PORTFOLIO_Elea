@@ -45,9 +45,9 @@ window.PORTFOLIO = {
         },
         {
             periode: 'Objectif',
-            titre: 'Poursuite d’études jusqu’au Master',
-            lieu: '',
-            texte: 'Me spécialiser dans les applications logicielles et le système d’information.'
+            titre: 'Continuer chez PAGOS',
+            lieu: 'Cabinet PAGOS',
+            texte: 'J’aimerais continuer à travailler dans mon entreprise.'
         }
     ],
 
@@ -214,7 +214,6 @@ window.PORTFOLIO = {
             { nom: 'CNIL', lien: 'https://www.cnil.fr/' },
             { nom: 'ANSSI', lien: 'https://cyber.gouv.fr/' }
         ],
-        demarche: 'Chaque semaine, je collecte les nouveautés, je garde les articles récents issus de sources fiables, puis je rédige un résumé et une analyse personnelle.',
         articles: [
             {
                 titre: 'Google repère un agent IA qui transforme seul des correctifs en attaques',

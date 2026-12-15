@@ -96,20 +96,22 @@ window.PORTFOLIO = {
             livrables: [{ label: 'Dossier de réalisation (PDF)', href: 'documents/Projet 1_Construction du flux NVA_EG.pdf' }],
             code: null
         },
-        {
+                {
             id: 'webtask',
             categorie: 'Entreprise',
             titre: 'Amélioration d’un site Web',
             sousTitre: 'Cabinet PAGOS · Site WebTask',
-            resume: 'Le projet WebTask vise à développer le site de suivi de projet interne à PAGOS, également utilisé par les clients du Cabinet.',
-            periode: '16/04/2026 – 17/04/2026',
+            resume: 'Le projet WebTask vise à développer le site de suivi de projet interne à PAGOS, également utilisé par les clients du Cabinet. En 2ème année, j’y ai ajouté la gestion des versions des tâches.',
+            periode: '16/04/2026 – 05/2027',
             bloc: 'presence',
             image: 'images/SITE WTK.png',
             tags: ['PHP', 'Symfony', 'Twig', 'JavaScript'],
             realisations: [
                 'Page de connexion et création d’un rôle « développeur ».',
                 'Bas de page : modification de la version possible uniquement pour certains rôles attribués.',
-                'Page d’historique des versions, visible uniquement pour certains rôles attribués.'
+                'Page d’historique des versions, visible uniquement pour certains rôles attribués.',
+                'Gestion des versions des tâches : les commentaires d’une tâche sont regroupés par version (V00.00, V01.00, V02.00…).',
+                'Rubrique « Anciens commentaires » : liste des versions avec statut, date et nombre de commentaires, filtre « Tout afficher » et affichage de la version choisie.'
             ],
             livrables: [{ label: 'Dossier de réalisation (PDF)', href: 'documents/Projet 2_Développement et amélioration du site Webtask_EG.pdf' }],
             code: null
@@ -133,12 +135,49 @@ window.PORTFOLIO = {
             code: null
         },
         {
+            id: 'refonte-pagos',
+            categorie: 'Entreprise',
+            titre: 'Refonte du site de l’entreprise',
+            sousTitre: 'Cabinet PAGOS · Site web',
+            resume: 'Refonte du site web de PAGOS (projet en cours), avec un site de développement sécurisé pour que mes N+1 suivent l’avancement.',
+            periode: '16/09/2026 – 02/2027 (en cours)',
+            bloc: 'presence',
+            image: 'images/REFONTE PAGOS.png',
+            tags: ['HTML', 'CSS', 'JavaScript', 'Figma'],
+            realisations: [
+                'Sauvegarde en local de l’ancien site WordPress (fichiers et export SQL) avant le début des travaux.',
+                'Maquettes réalisées sur Figma.',
+                'Développement du site sans WordPress, avec des fichiers CSS et JavaScript séparés par page.',
+                'Création du sous-domaine dev.pagos.fr, sécurisé (identification obligatoire), où les évolutions sont mises en ligne au fur et à mesure pour mes N+1.'
+            ],
+            livrables: [{ label: 'Dossier de réalisation (PDF)', href: 'documents/Projet 5_Refonte du site pagos.fr_EG.pdf' }],
+            code: null
+        },
+        {
+            id: 'transfert-lots',
+            categorie: 'Entreprise',
+            titre: 'Déploiement d’un configurateur transfert multi-lots',
+            sousTitre: 'Cabinet PAGOS · ERP Sylob 9',
+            resume: 'Configurateur permettant de scanner plusieurs numéros de lot à la suite pour les transférer en une seule fois vers un emplacement et/ou un lieu de stockage de destination.',
+            periode: '10/11/2026 – 12/11/2026',
+            bloc: 'service',
+            image: 'images/TRANSFERT MULTI-LOTS.png',
+            tags: ['ERP', 'Configurateur', 'Gestion de stock'],
+            realisations: [
+                'Scan de plusieurs numéros de lot à la suite, provenant du même lieu de stockage et du même emplacement que le premier lot scanné.',
+                'Contrôle à la saisie : la validation est bloquée avec un message si le lieu de stockage ou l’emplacement d’origine diffère de celui du premier lot.',
+                'Saisie de l’emplacement et/ou du lieu de stockage de destination, puis confirmation du transfert (Oui / Non).'
+            ],
+            livrables: [{ label: 'Dossier de réalisation (PDF)', href: 'documents/Projet 6_Configurateur de transfert de stock multi-lots_EG.pdf' }],
+            code: null
+        },
+        {
             id: 'portfolio',
             categorie: 'Campus Ermitage',
             titre: 'Sauvegarde et sécurisation du portfolio',
             sousTitre: 'Campus Ermitage · Ce site',
             resume: 'Site statique déployé sur GitHub Pages, avec sauvegarde locale du dépôt GitHub.',
-            periode: '01/05/2026 – 22/05/2026',
+            periode: '01/05/2026 – 05/2027',
             bloc: 'patrimoine',
             image: 'images/PORTFOLIO.png',
             tags: ['HTML', 'CSS', 'JavaScript', 'Git', 'GitHub Pages'],
@@ -155,7 +194,7 @@ window.PORTFOLIO = {
             titre: 'Site vitrine de voyage (POC)',
             sousTitre: 'Campus Ermitage · Travail en équipe',
             resume: 'Projet d’équipe : site vitrine interactif pour une start-up de voyages sur mesure, avec simulation de voyage et espace d’administration.',
-            periode: '01/01/2026 – 22/05/2026',
+            periode: '01/01/2026 – 05/2027',
             bloc: 'projet',
             image: 'images/SITE VITRINE.png',
             tags: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],

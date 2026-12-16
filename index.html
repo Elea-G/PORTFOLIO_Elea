@@ -8,12 +8,9 @@
     <meta name="theme-color" content="#14110f">
 
     <!-- Politique de sécurité : seuls le site, Google Fonts et Formspree sont autorisés -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'self'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap">
     <link rel="stylesheet" href="css/style.css">
 
     <script src="js/boot.js"></script>
@@ -119,6 +116,7 @@
 
                 <div class="center reveal">
                     <a href="fiche-e5.html" class="btn btn-gold" target="_blank" rel="noopener noreferrer">Consulter ma fiche E5 (PDF)</a>
+                </div>
             </div>
         </section>
 
@@ -158,10 +156,6 @@
                 </header>
 
                 <div class="veille-method reveal" id="veille-method"></div>
-
-                <h3 class="sub-title reveal">Articles sélectionnés</h3>
-                <ol class="veille-timeline" id="veille-grid"></ol>
-                <p class="veille-update" id="veille-update"></p>
             </div>
         </section>
 
@@ -225,7 +219,7 @@
         <div class="container footer-inner">
             <p>&copy; <span id="year">2026</span> Eléa Guilmot · Tous droits réservés</p>
             <a href="mentions-legales.html">Mentions légales et confidentialité</a>
-            <a href="#accueil" class="back-top">Retour en haut ↑</a>
+            <a href="#accueil">Retour en haut ↑</a>
         </div>
     </footer>
 

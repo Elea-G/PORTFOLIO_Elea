@@ -31,12 +31,6 @@
 
     /* ---------- Icônes (SVG, trait) ---------- */
     var ICONS = {
-        database: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
-        lifebuoy: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/>',
-        globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/>',
-        kanban: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v10"/>',
-        package: '<path d="M12 3l9 4.5v9L12 21l-9-4.5v-9z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/>',
-        cap: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/>',
         shield: '<path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L16 9.5"/>',
         target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/>',
         lock: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><path d="M12 15v2"/>'
@@ -240,36 +234,15 @@
         }).join('');
     }
 
-    /* ---------- Veille ---------- */
+    /* ---------- Veille (sujet et sources) ---------- */
     function renderVeille() {
         var v = D.veille;
         $('#veille-sujet').textContent = v.sujet;
 
         $('#veille-method').innerHTML =
-            '<div><h3>Mes outils</h3><ul class="method-list">' +
-                v.outils.map(function (o) { return '<li><strong>' + esc(o.nom) + '</strong><span>' + esc(o.texte) + '</span></li>'; }).join('') +
-            '</ul></div>' +
             '<div><h3>Mes sources</h3><ul class="pills">' +
                 v.sources.map(function (s) { return '<li><a href="' + esc(s.lien) + '" target="_blank" rel="noopener noreferrer">' + esc(s.nom) + '</a></li>'; }).join('') +
             '</ul></div>';
-
-        $('#veille-grid').innerHTML = v.articles.map(function (a, i) {
-            return '<li class="veille-item reveal">' +
-                '<details' + (i === 0 ? ' open' : '') + '>' +
-                    '<summary>' +
-                        '<time class="veille-date">' + esc(a.date) + '</time>' +
-                        '<span class="veille-titre"><span class="veille-src">' + esc(a.source) + '</span>' + esc(a.titre) + '</span>' +
-                    '</summary>' +
-                    '<div class="veille-detail">' +
-                        '<p><strong>Résumé.</strong> ' + esc(a.resume) + '</p>' +
-                        '<p class="veille-analyse"><strong>Mon analyse.</strong> ' + esc(a.analyse) + '</p>' +
-                        '<a class="text-link" href="' + esc(a.lien) + '" target="_blank" rel="noopener noreferrer">Lire l’article →</a>' +
-                    '</div>' +
-                '</details>' +
-            '</li>';
-        }).join('');
-
-        $('#veille-update').textContent = 'Dernière mise à jour : ' + v.misAJour;
     }
 
     /* ---------- Navigation ---------- */

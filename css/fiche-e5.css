@@ -1,0 +1,10 @@
+/* fiche-e5.html — lecteur PDF : la page occupe tout l'écran, seul le PDF défile */
+.fiche-page { display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+.fiche-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1rem; }
+.fiche-stage { position: relative; flex: 1; min-height: 0; background: #e9e4d9; }
+#viewerContainer { position: absolute; inset: 0; overflow: auto; }
+.fiche-message { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 1rem; }
+.fiche-message[hidden] { display: none; }
+@media (max-width: 640px) {
+    .fiche-page .brand-name { display: none; }
+}

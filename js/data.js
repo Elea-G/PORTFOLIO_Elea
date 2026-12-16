@@ -33,8 +33,8 @@ window.PORTFOLIO = {
         },
         {
             periode: 'En cours',
-            titre: 'BTS SIO option SLAM — 2ème année',
-            lieu: 'Campus Ermitage, Agen',
+            titre: 'BTS SIO option SLAM',
+            lieu : 'Formation',
             texte: 'Solutions Logicielles et Applications Métiers : cahier des charges, spécifications, développement et intégration.'
         },
         {
@@ -157,7 +157,7 @@ window.PORTFOLIO = {
             id: 'transfert-lots',
             categorie: 'Entreprise',
             titre: 'Déploiement d’un configurateur transfert multi-lots',
-            sousTitre: 'Cabinet PAGOS · ERP Sylob 9',
+            sousTitre: 'Cabinet PAGOS · ERP · pour un client',
             resume: 'Configurateur permettant de scanner plusieurs numéros de lot à la suite pour les transférer en une seule fois vers un emplacement et/ou un lieu de stockage de destination.',
             periode: '10/11/2026 – 12/11/2026',
             bloc: 'service',
@@ -173,9 +173,9 @@ window.PORTFOLIO = {
         },
         {
             id: 'portfolio',
-            categorie: 'Campus Ermitage',
+            categorie: 'Formation',
             titre: 'Sauvegarde et sécurisation du portfolio',
-            sousTitre: 'Campus Ermitage · Ce site',
+            sousTitre: 'Formation · PORTFOLIO',
             resume: 'Site statique déployé sur GitHub Pages, avec sauvegarde locale du dépôt GitHub.',
             periode: '01/05/2026 – 05/2027',
             bloc: 'patrimoine',
@@ -192,7 +192,7 @@ window.PORTFOLIO = {
             id: 'vitrine',
             categorie: 'Projets E6',
             titre: 'Site vitrine de voyage (POC)',
-            sousTitre: 'Campus Ermitage · Travail en équipe',
+            sousTitre: 'Travail en équipe',
             resume: 'Projet d’équipe : site vitrine interactif pour une start-up de voyages sur mesure, avec simulation de voyage et espace d’administration.',
             periode: '01/01/2026 – 05/2027',
             bloc: 'projet',
